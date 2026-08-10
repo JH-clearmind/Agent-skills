@@ -1,0 +1,4 @@
+interface:
+  display_name: "社交媒体视觉参考检索"
+  short_description: "跨平台检索社交媒体图片、创意案例、营销内容与视觉参考链接"
+  default_prompt: "使用 $search-social-references 检索“夏日气泡水海报”的跨平台视觉参考。"
